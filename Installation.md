@@ -1,9 +1,5 @@
 SmoothCoasters uses the [Fabric](https://fabricmc.net/use/) mod loader.
 
-# Dependencies
-
-* [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
-
 # Installation
 
 * [Install Fabric](https://fabricmc.net/wiki/install):
