@@ -1,5 +1,7 @@
 SmoothCoasters uses the [Fabric](https://fabricmc.net/use/) mod loader.
 
+**NOTE: SmoothCoasters only supports Minecraft 1.15.2.**
+
 # Installation
 
 * [Install Fabric](https://fabricmc.net/wiki/install):
