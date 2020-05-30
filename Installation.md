@@ -11,4 +11,4 @@ SmoothCoasters uses the [Fabric](https://fabricmc.net/use/) mod loader.
 * Create a folder called `mods`
 * Add the following .jar files to the `mods` folder:
     * Fabric API ([Download](https://www.curseforge.com/minecraft/mc-mods/fabric-api/download))
-    * SmoothCoasters ([Download](https://github.com/56738/SmoothCoasters/releases/latest))
+    * SmoothCoasters ([Download](https://ci.mg-dev.eu/view/all/job/SmoothCoasters/))
