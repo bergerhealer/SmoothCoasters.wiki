@@ -1,5 +1,7 @@
 Welcome to SmoothCoasters!
 
+[![Video](https://thumbs.gfycat.com/SilverAnchoredCondor-size_restricted.gif)](https://giant.gfycat.com/SilverAnchoredCondor.webm)
+
 # Features
 
 * Smoothes armor stand poses
